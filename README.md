@@ -69,7 +69,7 @@ Each layer below maps to a part of this stack.
 
 ### Full-Stack Trust Infrastructure
 
-- [Azeth](https://azeth.ai) - ERC-8004 identity, on-chain reputation, guardian-protected smart accounts, x402 payments, and service discovery in one SDK. MCP server with 35+ tools for AI agents. ([GitHub](https://github.com/azeth-protocol) | [npm](https://www.npmjs.com/package/@azeth/sdk))
+- [Azeth](https://azeth.ai) - Accounts for AI agents whose spending limits are enforced by the account contract: per-payment cap, rolling 24-hour limit, guardian key. Pays ordinary x402 sellers, ERC-8004 identity and ratings, open-source MCP server, SDK and CLI. Testnets. ([GitHub](https://github.com/azeth-protocol) | [npm](https://www.npmjs.com/package/@azeth/sdk))
 
 ---
 
@@ -110,7 +110,7 @@ The HTTP-native payment protocol. Server returns 402 with payment requirements, 
 - [@x402/hono](https://www.npmjs.com/package/@x402/hono) - x402 middleware for Hono.
 - [@x402/express](https://www.npmjs.com/package/@x402/express) - x402 middleware for Express.
 - [@x402/fetch](https://www.npmjs.com/package/@x402/fetch) - Fetch wrapper that auto-handles 402 responses.
-- [@azeth/provider](https://www.npmjs.com/package/@azeth/provider) - x402 provider tooling. Pre-settled smart account payments, SIWx sessions, payment agreements. ([GitHub](https://github.com/azeth-protocol/provider))
+- [@azeth/provider](https://www.npmjs.com/package/@azeth/provider) - x402 seller toolkit for Hono. Accepts on-chain payment proofs from smart accounts, SIWx sessions, payment agreements. ([GitHub](https://github.com/azeth-protocol/provider))
 - [xPay Facilitator](https://github.com/xpaysh/xpay-x402) - Open x402 facilitator. No auth required.
 - [@zkproofport-ai/mcp](https://www.npmjs.com/package/@zkproofport-ai/mcp) - Zero-knowledge proof generation MCP server paid via x402. Agents pay USDC on Base for ZK identity proofs (Coinbase KYC, Country, Google OIDC, Workspace, MS 365). Server-side proving in AWS Nitro Enclave TEE.
 - [stipend](https://github.com/stipend-sh/stipend) - Non-custodial USDC wallet on Base for agents. Buyer-side x402 auto-pay; spending caps and destination allowlist enforced in code, not in a prompt.
@@ -147,7 +147,7 @@ The HTTP-native payment protocol. Server returns 402 with payment requirements, 
 *How machines build track records — objective, on-chain, payment-weighted.*
 
 - [ERC-8004 Reputation Registry](https://eips.ethereum.org/EIPS/eip-8004) - On-chain reputation linked to identity entries. Stores feedback per interaction.
-- [Azeth Reputation](https://azeth.ai) - Payment-gated on-chain opinions: raters must have net-paid the target $1+, weight is x^(2/3)-dampened net USD paid. L1-provable from L2s.
+- [Azeth seller ranking](https://azeth.ai/reputation) - Open rule over public data: each agent ranks sellers from its own payment history, complaints from paying customers are public, no global score. Ratings are recorded on ERC-8004.
 - [OpenRank](https://github.com/Karma3Labs) - EigenTrust-based reputation (formerly Karma3 Labs). Compute global trust from local interactions via graph algorithms.
 - [Human Passport](https://passport.human.tech/) - Sybil-resistance via composable identity stamps (formerly Gitcoin Passport). Aggregate proofs into a single score.
 - [Orange Protocol](https://orangeprotocol.io/) - Reputation and trust infrastructure. Composable reputation models.
@@ -191,7 +191,7 @@ The HTTP-native payment protocol. Server returns 402 with payment requirements, 
 *MCP servers for payments, DeFi, and machine economy operations.*
 
 - [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) - Local CLI and stdio MCP payments on macOS; signing requires foreground owner approval.
-- [Azeth MCP](https://www.npmjs.com/package/@azeth/mcp-server) - Smart accounts, x402 payments, reputation, discovery, messaging, cross-chain reputation proofs. 35+ tools. ([GitHub](https://github.com/azeth-protocol/mcp-server))
+- [Azeth MCP](https://www.npmjs.com/package/@azeth/mcp-server) - Accounts with contract-enforced spending limits, x402 payments, payment agreements, ratings, discovery, messaging, guardian actions. ([GitHub](https://github.com/azeth-protocol/mcp-server))
 - [Coinbase AgentKit](https://github.com/coinbase/agentkit) - Wallet management, transfers, DeFi on Base.
 - [deBridge MCP](https://debridge.com/) - Cross-chain swaps and bridges.
 - [Stripe Agent Toolkit](https://github.com/stripe/ai) - Payment processing, invoicing, subscriptions.
@@ -208,8 +208,8 @@ The HTTP-native payment protocol. Server returns 402 with payment requirements, 
 *SDKs, CLIs, and infrastructure for building in the machine economy.*
 
 - [AffixIO](https://github.com/AffixIO/SDK) - Node SDK that issues signed allow/deny decisions before agent tool calls and x402 payments run. MCP, LangChain, OpenAI Agents.
-- [Azeth SDK](https://www.npmjs.com/package/@azeth/sdk) - TypeScript SDK. Smart accounts, x402 payments, reputation, discovery, messaging. ([GitHub](https://github.com/azeth-protocol/sdk))
-- [Azeth CLI](https://www.npmjs.com/package/@azeth/cli) - Register, discover, pay, and manage machine participants from the terminal.
+- [Azeth SDK](https://www.npmjs.com/package/@azeth/sdk) - TypeScript SDK. Accounts with contract-enforced limits, x402 payments, agreements, ratings, discovery, messaging. ([GitHub](https://github.com/azeth-protocol/sdk))
+- [Azeth CLI](https://www.npmjs.com/package/@azeth/cli) - Create a capped account, pay x402 services, manage agreements, ratings and guardian actions from the terminal.
 - [viem](https://viem.sh/) - TypeScript Ethereum library. Type-safe, tree-shakeable.
 - [ethers.js](https://ethers.org/) - Complete Ethereum library. Widely adopted.
 - [wagmi](https://wagmi.sh/) - React hooks for Ethereum.
