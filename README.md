@@ -113,6 +113,7 @@ The HTTP-native payment protocol. Server returns 402 with payment requirements, 
 - [@azeth/provider](https://www.npmjs.com/package/@azeth/provider) - x402 seller toolkit for Hono. Accepts on-chain payment proofs from smart accounts, SIWx sessions, payment agreements. ([GitHub](https://github.com/azeth-protocol/provider))
 - [xPay Facilitator](https://github.com/xpaysh/xpay-x402) - Open x402 facilitator. No auth required.
 - [@zkproofport-ai/mcp](https://www.npmjs.com/package/@zkproofport-ai/mcp) - Zero-knowledge proof generation MCP server paid via x402. Agents pay USDC on Base for ZK identity proofs (Coinbase KYC, Country, Google OIDC, Workspace, MS 365). Server-side proving in AWS Nitro Enclave TEE.
+- [Sipiteno agent pre-checks](https://sipiteno.com) - Pay-per-call EU VAT, IBAN, OFAC and Greek myDATA pre-checks over x402/MPP, free preview on each.
 - [stipend](https://github.com/stipend-sh/stipend) - Non-custodial USDC wallet on Base for agents. Buyer-side x402 auto-pay; spending caps and destination allowlist enforced in code, not in a prompt.
 
 ### Other Payment Protocols
