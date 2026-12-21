@@ -208,6 +208,7 @@ The HTTP-native payment protocol. Server returns 402 with payment requirements, 
 *SDKs, CLIs, and infrastructure for building in the machine economy.*
 
 - [AffixIO](https://github.com/AffixIO/SDK) - Node SDK that issues signed allow/deny decisions before agent tool calls and x402 payments run. MCP, LangChain, OpenAI Agents.
+- [Agent Commerce Guard](https://fxjim.github.io/agent-commerce-guard/developers/retry/) - Free browser and Node tests that count mock payment and order attempts when an agent retries checkout after a lost reply.
 - [Azeth SDK](https://www.npmjs.com/package/@azeth/sdk) - TypeScript SDK. Accounts with contract-enforced limits, x402 payments, agreements, ratings, discovery, messaging. ([GitHub](https://github.com/azeth-protocol/sdk))
 - [Azeth CLI](https://www.npmjs.com/package/@azeth/cli) - Create a capped account, pay x402 services, manage agreements, ratings and guardian actions from the terminal.
 - [viem](https://viem.sh/) - TypeScript Ethereum library. Type-safe, tree-shakeable.
