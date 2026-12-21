@@ -194,6 +194,7 @@ The HTTP-native payment protocol. Server returns 402 with payment requirements, 
 - [Azeth MCP](https://www.npmjs.com/package/@azeth/mcp-server) - Accounts with contract-enforced spending limits, x402 payments, payment agreements, ratings, discovery, messaging, guardian actions. ([GitHub](https://github.com/azeth-protocol/mcp-server))
 - [Coinbase AgentKit](https://github.com/coinbase/agentkit) - Wallet management, transfers, DeFi on Base.
 - [deBridge MCP](https://debridge.com/) - Cross-chain swaps and bridges.
+- [ReMynd](https://github.com/move37-com/remynd-mcp) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Stripe Agent Toolkit](https://github.com/stripe/ai) - Payment processing, invoicing, subscriptions.
 - [Uniswap MCP](https://github.com/uniswap) - DEX swaps and liquidity.
 - [1inch MCP](https://1inch.com/) - DEX aggregator for optimal swap routing.
