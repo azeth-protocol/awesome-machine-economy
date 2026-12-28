@@ -195,6 +195,7 @@ The HTTP-native payment protocol. Server returns 402 with payment requirements, 
 - [Coinbase AgentKit](https://github.com/coinbase/agentkit) - Wallet management, transfers, DeFi on Base.
 - [deBridge MCP](https://debridge.com/) - Cross-chain swaps and bridges.
 - [Stripe Agent Toolkit](https://github.com/stripe/ai) - Payment processing, invoicing, subscriptions.
+- [TxGuard](https://github.com/idioma/txguard) - Pre-sign transaction and EIP-712 firewall for agent wallets; free verdicts, paid reports via x402 USDC on Base.
 - [Uniswap MCP](https://github.com/uniswap) - DEX swaps and liquidity.
 - [1inch MCP](https://1inch.com/) - DEX aggregator for optimal swap routing.
 - [Aave MCP](https://aave.com/) - Lending and borrowing protocol tools.
