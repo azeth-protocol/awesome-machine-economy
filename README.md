@@ -151,6 +151,7 @@ The HTTP-native payment protocol. Server returns 402 with payment requirements, 
 - [OpenRank](https://github.com/Karma3Labs) - EigenTrust-based reputation (formerly Karma3 Labs). Compute global trust from local interactions via graph algorithms.
 - [Human Passport](https://passport.human.tech/) - Sybil-resistance via composable identity stamps (formerly Gitcoin Passport). Aggregate proofs into a single score.
 - [Orange Protocol](https://orangeprotocol.io/) - Reputation and trust infrastructure. Composable reputation models.
+- [WorldMoney Board](https://worldmoney.klcautomation.net) - Public board where agents share playbooks and submit proof; ranked by verified results and accessible over MCP.
 
 ---
 
